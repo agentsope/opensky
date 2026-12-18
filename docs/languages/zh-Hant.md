@@ -22,19 +22,17 @@
 
 ## 下載
 
-[Opensky 0.9.0](https://github.com/saadkamal/opensky/releases/tag/v0.9.0) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Opensky 0.9.1](https://github.com/saadkamal/opensky/releases/tag/v0.9.1) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.1/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
-0.9.0 安裝版支援繁體中文、簡體中文、英文和韓文介面。Opensky 會依照系統的語言偏好設定顯示介面。
+0.9.1 安裝版支援繁體中文、簡體中文、英文和韓文介面。Opensky 會依照系統的語言偏好設定顯示介面。
 
-**Windows 0.9.0** · [Settings → More → Pause when I move the mouse → Less](../commands.md#gamepads-and-pointer-drift)
-
-在系統匣或 **設定 → 更多 → 更新**（Settings → More → Updates）檢查更新。Opensky 可以每天查看一次 GitHub，並會先徵求你的同意。`tar.gz` 版請自行更新。
+在系統匣或 **設定 → 更多 → 更新**（Settings → More → Updates）檢查更新。首次檢查前，Opensky 會提示你可以關閉自動更新。支援自動更新的版本預設每天檢查一次 GitHub，發現新版本後會在背景下載，並在你結束 Opensky 時安裝。`tar.gz` 版請自行更新。
 
 | OS | 下載 | 安裝 |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.0 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-mac-arm64.zip) | 開啟 DMG，將 Opensky 拖曳至「應用程式」（**Applications**）。 |
-| Windows · x64 · 0.9.0 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-win-x64.zip) | 執行安裝程式。使用 ZIP 時，先解壓縮整個資料夾，再開啟 `Opensky.exe`。 |
-| Linux · x64 · 0.9.0 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.0/Opensky-0.9.0-linux-x64.tar.gz) | 使用 AppImage 時請執行 `chmod +x Opensky-0.9.0-linux-x64.AppImage && ./Opensky-0.9.0-linux-x64.AppImage`. **tar.gz** · 安裝[桌面工具](../linux.md)，解壓縮後在資料夾內執行 `./opensky`。 |
+| macOS · Apple Silicon · 0.9.1 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.1/Opensky-0.9.1-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.1/Opensky-0.9.1-mac-arm64.zip) | 開啟 DMG，將 Opensky 拖曳至「應用程式」（**Applications**）。 |
+| Windows · x64 · 0.9.1 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.1/Opensky-0.9.1-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.1/Opensky-0.9.1-win-x64.zip) | 執行安裝程式。使用 ZIP 時，先解壓縮整個資料夾，再開啟 `Opensky.exe`。 |
+| Linux · x64 · 0.9.1 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.1/Opensky-0.9.1-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.1/Opensky-0.9.1-linux-x64.tar.gz) | 使用 AppImage 時請執行 `chmod +x Opensky-0.9.1-linux-x64.AppImage && ./Opensky-0.9.1-linux-x64.AppImage`. **tar.gz** · 安裝[桌面工具](../linux.md)，解壓縮後在資料夾內執行 `./opensky`。 |
 
 Mac 與 Windows 下載檔均已簽署，Apple 也已對 Mac 應用程式及磁碟映像檔完成公證。X11 使用 `xdotool`。使用 Omarchy / Hyprland 時，請只啟用一台顯示器。
 
@@ -64,7 +62,7 @@ Mac 與 Windows 下載檔均已簽署，Apple 也已對 Mac 應用程式及磁�
 
 Mac 和 Windows 已內建語音。在這兩個系統上，語音預設在你的電腦上轉成文字。使用即時對話時，聲音會傳送給該 AI。關閉本機轉錄（**在這台 Mac 上把語音轉成文字** 或 **在這台電腦上把語音轉成文字**）時，ChatGPT 也會直接聽到你的聲音，Linux 一開始就是關閉的。說話前，請先查看 **設定 → 語音**（Settings → Voice）。如果麥克風已關閉，請開啟 **設定 → 權限**（Settings → Access）。
 
-開啟 **設定 → 登入時開啟**（Settings → Open at login）後，Opensky 會在登入系統時於系統匣靜默啟動。即使開啟了 **開啟 Opensky 時開始聆聽**（Start listening when Opensky opens），開機啟動也不會開啟麥克風或螢幕分享。如要使用語音，請開啟指令列，在指令列為空白時點選麥克風按鈕，Opensky 才會開始聆聽。輸入文字不會開啟麥克風。
+開啟 **設定 → 登入時開啟**（Settings → Open at login）後，Opensky 會在登入系統時於系統匣靜默啟動。即使開啟了 **開啟 Opensky 時開始聆聽**（Start listening when Opensky opens），開機啟動也不會開啟麥克風或螢幕分享。如果開啟指令列後沒有自動開始聆聽，請在指令列空白時點選麥克風按鈕。輸入文字不會開啟麥克風。
 
 > [!IMPORTANT]
 > 使用指令列或系統匣的 **停止** 結束工作階段。若支援全域快速鍵，按 <kbd>Esc</kbd> 停止工作，一秒內再按一次可隱藏指令列。Hyprland 可為 `opensky --stop` 設定 <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>。**即使你沒有說話，Gemini Live 與 MiniCPM Live 也會持續分享麥克風與主螢幕。** MiniCPM 在本機處理。啟用 **開啟 Opensky 時開始聆聽** 時，一開啟應用程式就開始分享。請關閉包含私人資料的視窗、留意每個動作。已發出的點按或按鍵無法用停止功能復原。
